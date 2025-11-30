@@ -1,16 +1,24 @@
 ## Hi there 👋
+# 👋 Hi, I'm Bala Ganesh  
+🎓 CSE Student | 💻 Developer | 🌐 Cloud & Backend Enthusiast  
 
-<!--
-**balaganesh-b/balaganesh-b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔧 Technologies
+- Languages: Java, Python, C, JavaScript  
+- Web: React, Node.js, Express  
+- Cloud & DevOps: Docker, Kubernetes (Basic), GitHub Actions  
+- Database: MySQL, MongoDB  
 
-Here are some ideas to get you started:
+## 📌 Featured Projects
+- 🔥 Smart Attendance System using Face Recognition  
+- 🌐 Full-Stack Note-taking App (React + Node)  
+- 🤖 Chatbot using NLP  
+- 📱 E-commerce App Using MERN  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Goals
+- Master DSA (LeetCode + GFG)  
+- Contribute to Open Source  
+- Build 10 real-world projects
+
+### 📫 Connect with Me
+LinkedIn: www.linkedin.com/in/b-balaganesh 
+Email: balaganesh1901@gmail.com
